@@ -1,3 +1,7 @@
 ### Отчет по лабе 1
 Предложение: мастер изготавливает карандаш.
 ![none](https://github.com/maslov5/chebupeli/blob/main/лаборатория%201/model.png?raw=true)
+Предложение:мастер изготавливает карандаш по тех документации с помощью инструментов
+![none](https://github.com/maslov5/chebupeli/blob/main/лаборатория%201/usecase.png?raw=true)
+Диаграмма классов
+![none](https://github.com/maslov5/chebupeli/blob/main/лаборатория%201/сlass.png?raw=true)
