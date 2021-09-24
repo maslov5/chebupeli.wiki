@@ -4,4 +4,4 @@
 Предложение:мастер изготавливает карандаш по тех документации с помощью инструментов
 ![none](https://github.com/maslov5/chebupeli/blob/main/лаборатория%201/usecase.png?raw=true)
 Диаграмма классов
-![none](https://github.com/maslov5/chebupeli/blob/main/лаборатория%201/сlass.png?raw=true)
+![none](https://github.com/maslov5/chebupeli/blob/main/лаборатория%201/class.png?raw=true)
