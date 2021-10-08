@@ -11,4 +11,4 @@
 
 ### Лабораторная №2 - определение подсистемы и надсистемы
 Предложение: производство карандаша
-![none] (https://github.com/maslov5/chebupeli/blob/main/лаба2/Снимок%20экрана%202021-10-08%20165542.png)
+![none] (https://github.com/maslov5/chebupeli/blob/main/лаба2/Снимок%20экрана%202021-10-08%20165542.png?raw=true)
