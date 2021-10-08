@@ -8,3 +8,5 @@
  
 Диаграмма классов
 ![none](https://github.com/maslov5/chebupeli/blob/main/лаборатория%201/class.png?raw=true)
+
+### Отчет по лабе 2
