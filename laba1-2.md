@@ -49,6 +49,15 @@ A1 - Обрезка сердечника
 
 ![none](https://github.com/maslov5/chebupeli/blob/main/лаба2/Снимок%20экрана%202021-10-08%20175651диаграмма.png?raw=true)
 
+### Лабораторная №3
+DFD-диаграмма (блок: обрезка сердечника):
+###
+![none](https://github.com/maslov5/chebupeli/blob/main/лаба%203/дфд.png?raw=true)
 
+###
+![none](https://github.com/maslov5/chebupeli/blob/main/лаба%203/последовательность.png?raw=true)
 
+###
+
+![none](https://github.com/maslov5/chebupeli/blob/main/лаба%203/ер.png?raw=true)
 
